@@ -1,0 +1,20 @@
+{
+  "name": "bio-digital-reef",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:mobile\" \"npm run dev:ocean\"",
+    "dev:server": "npm run dev -w @reef/server",
+    "dev:mobile": "npm run dev -w @reef/mobile",
+    "dev:ocean": "npm run dev -w @reef/ocean",
+    "typecheck": "npm run typecheck -ws"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}
